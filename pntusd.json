@@ -1,7 +1,0 @@
-{
-  "name": "Pinethrust USD",
-  "symbol": "PNTUSD",
-  "description": "PNTUSD is the settlement token of the Pinethrust group, used to buy THRUST. 1 PNTUSD = $1 within Pinethrust; issued and redeemed by Pinethrust. Some units may be issued before payment (credit).",
-  "image": "https://raw.githubusercontent.com/FluffyFrenchie/pinethrust-assets/main/pntusd.png",
-  "external_url": "https://REPLACE-WITH-YOUR-SITE"
-}
